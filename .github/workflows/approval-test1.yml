@@ -1,0 +1,12 @@
+name: Staging Approval Test
+
+on:
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: Staging
+    steps:
+      - name: Test deployment
+        run: echo "Staging approval test successful"
