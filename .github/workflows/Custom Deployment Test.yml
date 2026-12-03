@@ -1,0 +1,12 @@
+name: Custom Deployment Test
+
+on:
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: Staging
+    steps:
+      - name: Deployment test
+        run: echo "Testing custom deployment protection"
